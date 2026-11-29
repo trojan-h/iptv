@@ -6,13 +6,13 @@ https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
 #EXTINF:-1 tvg-name="ZDF " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-de.png" tvg-id="ZDF.de" tvg-country="DE" group-title="Germany;General",ZDF
 https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
-#EXTINF:-1 tvg-name="3sat " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/500px-3sat_2019.svg.png" tvg-id="3sat.de" tvg-country="DE" group-title="Germany;General",3sat
+#EXTINF:-1 tvg-name="3sat " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/3sat-de.png" tvg-id="3sat.de" tvg-country="DE" group-title="Germany;General",3sat
 https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
-#EXTINF:-1 tvg-name="ARD Alpha " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/500px-ARD_alpha.svg.png" tvg-id="ARDalpha.de" tvg-country="DE" group-title="Germany;Documentary",ARD Alpha
+#EXTINF:-1 tvg-name="ARD Alpha " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ard-alpha-de.png" tvg-id="ARDalpha.de" tvg-country="DE" group-title="Germany;Documentary",ARD Alpha
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="ARTE " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/arte-de.png" tvg-id="ARTE.de" tvg-country="DE" group-title="Germany;Documentary",ARTE
 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
-#EXTINF:-1 tvg-name="DELUXE MUSIC RAP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Deluxe_Rap_Logo_2023.svg/500px-Deluxe_Rap_Logo_2023.svg.png" tvg-id="DELUXERAP.de" tvg-country="DE" group-title="Germany;Music",DELUXE MUSIC RAP
+#EXTINF:-1 tvg-name="DELUXE MUSIC RAP" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/deluxe-rap-de.png" tvg-id="DELUXERAP.de" tvg-country="DE" group-title="Germany;Music",DELUXE MUSIC RAP
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-b9wk30gah7usk.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD3800001QD
 #EXTINF:-1 tvg-name="KiKa " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kika-de.png" tvg-id="KiKA.de" tvg-country="DE" group-title="Germany;Kids",KiKa
@@ -21,7 +21,7 @@ https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 #EXTINF:-1 tvg-name="Phoenix " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/phoenix-de.png" tvg-id="phoenix.de" tvg-country="DE" group-title="Germany;News",Phoenix
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
-#EXTINF:-1 tvg-name="Tagesschau24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tagesschau24-2012.svg/500px-Tagesschau24-2012.svg.png" tvg-id="tagesschau24.de" tvg-country="DE" group-title="Germany;News",Tagesschau24
+#EXTINF:-1 tvg-name="Tagesschau24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tagesschau24-de.png" tvg-id="tagesschau24.de" tvg-country="DE" group-title="Germany;News",Tagesschau24
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-name="Welt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/welt-de.png" tvg-id="WELT.de" tvg-country="DE" group-title="Germany;News",Welt
 https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
@@ -34,10 +34,10 @@ https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
 https://mcdn-one.ard.de/ardone/hls/master.m3u8
 #EXTINF:-1 tvg-name="BR Süd " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/br-sud-de.png" tvg-id="BRFernsehenSued.de" tvg-country="DE" group-title="Germany;General",BR Süd
 https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
-#EXTINF:-1 tvg-name="DELUXE MUSIC DANCE BY KONTOR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deluxe_Dance_by_Kontor_Logo_2023.svg/500px-Deluxe_Dance_by_Kontor_Logo_2023.svg.png" tvg-id="DELUXEDANCEbyKontor.de" tvg-country="DE" group-title="Germany;Music",DELUXE MUSIC DANCE BY KONTOR
+#EXTINF:-1 tvg-name="DELUXE MUSIC DANCE BY KONTOR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/deluxe-dance-de.png" tvg-id="DELUXEDANCEbyKontor.de" tvg-country="DE" group-title="Germany;Music",DELUXE MUSIC DANCE BY KONTOR
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-fsj5fkarzw3mw.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE23000015Y
-#EXTINF:-1 tvg-name="BR Nord" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_BR_Fernsehen_2021.svg/500px-Logo_BR_Fernsehen_2021.svg.png" tvg-id="BRFernsehenNord.de" tvg-country="DE" group-title="Germany;General",BR Nord
+#EXTINF:-1 tvg-name="BR Nord" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/br-fernsehen-de.png" tvg-id="BRFernsehenNord.de" tvg-country="DE" group-title="Germany;General",BR Nord
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="Allgäu TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/allgau-tv-de.png" tvg-id="AllgaeuTV.de" tvg-country="DE" group-title="Germany;Regional",Allgäu TV
 https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
@@ -254,7 +254,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4454
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4472
 #EXTINF:-1 tvg-name="Hip-Hop/R&B" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2693c8ce-05be-463b-894e-62e3a1f3b834/hip_hop_r_n_b_rdx.png" tvg-country="DE" group-title="Germany;Music",Hip-Hop/R&B
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4473
-#EXTINF:-1 tvg-name="Remember the 80s" tvg-logo="" tvg-country="DE" group-title="Germany;Music",Remember the 80s
+#EXTINF:-1 tvg-name="Remember the 80s" tvg-logo="https://i.imgur.com/duwc8E8.png" tvg-country="DE" group-title="Germany;Music",Remember the 80s
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4456
 #EXTINF:-1 tvg-name="Easy Listening" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png" tvg-country="DE" group-title="Germany;Music",Easy Listening
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4457
@@ -324,20 +324,20 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/p
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8
 #EXTINF:-1 tvg-name="MAN-GA" tvg-logo="https://i.imgur.com/8a6WYU2.png" tvg-id="Manga.it" tvg-country="IT" group-title="Italy;Entertainment",MAN-GA
 https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u
-#EXTINF:-1 tvg-name="Radio24-IlSole24OreTV" tvg-logo="https://i.imgur.com/NTqrdWW.png" tvg-id="Radio24TV.it" tvg-country="IT" group-title="Italy;News",Radio24-IlSole24OreTV
+#EXTINF:-1 tvg-name="Radio24-IlSole24OreTV" tvg-logo="https://i.imgur.com/NTqrdWW.png" tvg-id="IT3300001G3" tvg-country="IT" group-title="Italy;News",Radio24-IlSole24OreTV
 https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
 https://d2dbp0vlkc2nei.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-95dzbynn83lu0/IlSole24ORETV_IT.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT3300001G3
-#EXTINF:-1 tvg-name="BeJoy.Kids" tvg-logo="https://i.imgur.com/zuR9Go5.png" tvg-id="BeJoyKids.it" tvg-country="IT" group-title="Italy;Kids",BeJoy.Kids
+#EXTINF:-1 tvg-name="BeJoy.Kids" tvg-logo="https://i.imgur.com/zuR9Go5.png" tvg-id="IT2600014Z6" tvg-country="IT" group-title="Italy;Kids",BeJoy.Kids
 https://stream.paroledivita.org/bejoy.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-q86fh06jebvrx.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT2600014Z6&coppa=1
-#EXTINF:-1 tvg-name="RadioFreccia" tvg-logo="https://i.imgur.com/J5N9F7Z.png" tvg-id="RadioFrecciaTV.it" tvg-country="IT" group-title="Italy;Music",RadioFreccia
+#EXTINF:-1 tvg-name="RadioFreccia" tvg-logo="https://i.imgur.com/J5N9F7Z.png" tvg-id="RADIOFRECCIA.HD.it" tvg-country="IT" group-title="Italy;Music",RadioFreccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-o66pv985b36ik.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT300001586
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 #EXTINF:-1 tvg-name="RDS Social TV" tvg-logo="https://i.imgur.com/TY6FhqI.png" tvg-id="Rds Social Tv.it" tvg-country="IT" group-title="Italy;Music",RDS Social TV
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
 https://stream.rdstv.radio/index.m3u8
-#EXTINF:-1 tvg-name="Radio ZETA" tvg-logo="https://i.imgur.com/0MgCm1n.png" tvg-id="RadioZetaTV.it" tvg-country="IT" group-title="Italy;Music",Radio ZETA
+#EXTINF:-1 tvg-name="Radio ZETA" tvg-logo="https://i.imgur.com/0MgCm1n.png" tvg-id="IT3000016RH" tvg-country="IT" group-title="Italy;Music",Radio ZETA
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-e3le4aye16u7z.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT3000016RH
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
@@ -364,7 +364,7 @@ https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
 https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Cusano Italia Tv" tvg-logo="https://i.imgur.com/9F1sVjZ.png" tvg-country="IT" group-title="Italy;News",Cusano Italia Tv
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Giornale Radio Tv" tvg-logo="https://i.imgur.com/TMtvCLL.jpg" tvg-country="IT" group-title="Italy;News",Giornale Radio Tv
+#EXTINF:-1 tvg-name="Giornale Radio Tv" tvg-logo="https://i.imgur.com/TMtvCLL.jpg" tvg-id="ITBB5000002N0" tvg-country="IT" group-title="Italy;News",Giornale Radio Tv
 https://d2objm2dlouur1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-z33qeimgfowbx-prod/giornaleradio/index.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=ITBB5000002N0
 https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Onda Web Radio" tvg-logo="https://i.imgur.com/3hTvrC8.jpg" tvg-country="IT" group-title="Italy;Music",Onda Web Radio
@@ -410,23 +410,23 @@ https://proxy.media.convergenze.it/stiletv/streams/oQOFd7JglHjO1631525551097.m3u
 http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8
 #EXTINF:-1 tvg-name="51 Radio TV" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" tvg-id="51RadioTV.it@SD" tvg-country="IT" group-title="Italy;Music",51 Radio TV
 http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
-#EXTINF:-1 tvg-name="70-80 TV (1080P)" tvg-logo="https://i.imgur.com/y4kNV3Q.png" tvg-id="7080TV.it@SD" tvg-country="IT" group-title="Italy;Music",70-80 TV (1080P)
+#EXTINF:-1 tvg-name="70-80 TV (1080P)" tvg-logo="https://i.imgur.com/y4kNV3Q.png" tvg-id="IT500006GE" tvg-country="IT" group-title="Italy;Music",70-80 TV (1080P)
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-7sxv0ommpww7h.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT500006GE
 #EXTINF:-1 tvg-name="Euro Indie Music Chart TV" tvg-logo="https://i.imgur.com/lF0iofX.png" tvg-id="EuroIndieMusicChartTV.it@SD" tvg-country="IT" group-title="Italy;Music",Euro Indie Music Chart TV
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 #EXTINF:-1 tvg-name="FM ITALIA" tvg-logo="https://i.imgur.com/54CO2u9.png" tvg-id="FMITALIA.it@SD" tvg-country="IT" group-title="Italy;Music",FM ITALIA
 https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Italian Fishing TV" tvg-logo="https://i.imgur.com/qrn6tUO.png" tvg-id="ItalianFishingTV.it@SD" tvg-country="IT" group-title="Italy;Lifestyle",Italian Fishing TV
+#EXTINF:-1 tvg-name="Italian Fishing TV" tvg-logo="https://i.imgur.com/qrn6tUO.png" tvg-id="IT600001L6" tvg-country="IT" group-title="Italy;Lifestyle",Italian Fishing TV
 https://fms.premio.link/fishingtv/playlist.m3u8
 https://d2cz19kw3l63dx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52hbmsz1pyype/index.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT600001L6
 #EXTINF:-1 tvg-name="Kiss Kiss Napoli TV" tvg-logo="https://i.imgur.com/RsGiBwE.png" tvg-id="KissKissNapoliTV.it@SD" tvg-country="IT" group-title="Italy;Music",Kiss Kiss Napoli TV
 https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Mediaset Italia" tvg-logo="https://i.imgur.com/F4gyqhw.png" tvg-id="MediasetItalia.it@SD" tvg-country="IT" group-title="Italy;General",Mediaset Italia
+#EXTINF:-1 tvg-name="Mediaset Italia" tvg-logo="https://i.imgur.com/F4gyqhw.png" tvg-id="mediaset.il" tvg-country="IT" group-title="Italy;General",Mediaset Italia
 https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
 #EXTINF:-1 tvg-name="Radio Capital TiVu" tvg-id="RadioCapitalTiVu.it@HD" tvg-country="IT" group-title="Italy;Music",Radio Capital TiVu
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Freccia TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/radio-freccia-it.png" tvg-id="Radiofreccia.it@SD" tvg-country="IT" group-title="Italy;Music",Radio Freccia TV
+#EXTINF:-1 tvg-name="Radio Freccia TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/radio-freccia-it.png" tvg-id="RADIOFRECCIA.HD.it" tvg-country="IT" group-title="Italy;Music",Radio Freccia TV
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-o66pv985b36ik.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT300001586
 #EXTINF:-1 tvg-name="Radio Ibiza TV" tvg-logo="https://i.imgur.com/KfFqYQi.png" tvg-id="RadioIbizaTV.it@SD" tvg-country="IT" group-title="Italy;Music",Radio Ibiza TV
@@ -441,22 +441,22 @@ https://56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8
 https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Radio Taormina Sicilia" tvg-logo="https://i.imgur.com/SrhtocV.png" tvg-id="RadioTaorminaSicilia.it@SD" tvg-country="IT" group-title="Italy;Music",Radio Taormina Sicilia
 https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Zeta TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/radio-zeta-it.png" tvg-id="RadioZeta.it@SD" tvg-country="IT" group-title="Italy;Music",Radio Zeta TV
+#EXTINF:-1 tvg-name="Radio Zeta TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/radio-zeta-it.png" tvg-id="IT3000016RH" tvg-country="IT" group-title="Italy;Music",Radio Zeta TV
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-e3le4aye16u7z.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT3000016RH
 #EXTINF:-1 tvg-name="Rai Italia" tvg-logo="https://i.imgur.com/1nN4rEP.png" tvg-id="RaiItalia.it@EuropeAfrica" tvg-country="IT" group-title="Italy;General",Rai Italia
 https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
 #EXTINF:-1 tvg-name="Rai World Premium" tvg-logo="https://i.imgur.com/tDuKkh3.png" tvg-id="RaiWorldPremium.it@SD" tvg-country="IT" group-title="Italy;Movies",Rai World Premium
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
-#EXTINF:-1 tvg-name="RTL 102.5 Best" tvg-logo="https://i.imgur.com/9PNlbaq.png" tvg-id="RTL1025Best.it@SD" tvg-country="IT" group-title="Italy;Music",RTL 102.5 Best
+#EXTINF:-1 tvg-name="RTL 102.5 Best" tvg-logo="https://i.imgur.com/9PNlbaq.png" tvg-id="IT3000012PW" tvg-country="IT" group-title="Italy;Music",RTL 102.5 Best
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-3x79cyqsrrdcg.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT3000012PW
 #EXTINF:-1 tvg-name="RTL 102.5 Bro&Sis" tvg-logo="https://i.imgur.com/EWbK4XZ.png" tvg-id="RTL1025BroSis.it@SD" tvg-country="IT" group-title="Italy;Music",RTL 102.5 Bro&Sis
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist_video.m3u8
-#EXTINF:-1 tvg-name="RTL 102.5 Caliente" tvg-logo="https://i.imgur.com/P0zsi6I.png" tvg-id="RTL1025Caliente.it@SD" tvg-country="IT" group-title="Italy;Music",RTL 102.5 Caliente
+#EXTINF:-1 tvg-name="RTL 102.5 Caliente" tvg-logo="https://i.imgur.com/P0zsi6I.png" tvg-id="IT30000132N" tvg-country="IT" group-title="Italy;Music",RTL 102.5 Caliente
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist_video.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-jviafpwq264j4.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT30000132N
-#EXTINF:-1 tvg-name="RTL 102.5 Disco" tvg-logo="https://i.imgur.com/JA1OPrz.png" tvg-id="RTL1025Disco.it@SD" tvg-country="IT" group-title="Italy;Music",RTL 102.5 Disco
+#EXTINF:-1 tvg-name="RTL 102.5 Disco" tvg-logo="https://i.imgur.com/JA1OPrz.png" tvg-id="IT3000014RV" tvg-country="IT" group-title="Italy;Music",RTL 102.5 Disco
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-m9cbdx6zp0a95.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT3000014RV
 #EXTINF:-1 tvg-name="RTL 102.5 Napulè" tvg-logo="https://i.imgur.com/HFPw1YW.png" tvg-id="RTL1025Napule.it@SD" tvg-country="IT" group-title="Italy;Music",RTL 102.5 Napulè
@@ -469,16 +469,16 @@ https://stream1.aswifi.it/stereo5/live/index.m3u8
 http://wms.shared.streamshow.it:1935/visualradio/visualradio/live.m3u8
 #EXTINF:-1 tvg-name="Romantica TV" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Romantica%20TV.jpeg" tvg-id="RomanticaTV.it@SD" tvg-country="IT" group-title="Italy;Music",Romantica TV
 https://stream10.xdevel.com/video0s977363-1901/stream/playlist_dvr.m3u8
-#EXTINF:-1 tvg-name="7 Gold" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg" tvg-country="IT" group-title="Italy;Entertainment",7 Gold
+#EXTINF:-1 tvg-name="7 Gold" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/7gold-it.png" tvg-country="IT" group-title="Italy;Entertainment",7 Gold
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
 #EXTINF:-1 tvg-name="Boing" tvg-logo="https://i.imgur.com/rabKj9i.png" tvg-id="Boing.it" tvg-country="IT" group-title="Italy;Kids",Boing
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 #EXTINF:-1 tvg-name="Cartoonito" tvg-logo="https://i.imgur.com/6vYWCD0.png" tvg-id="Cartoonito.it" tvg-country="IT" group-title="Italy;Kids",Cartoonito
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
-#EXTINF:-1 tvg-name="Class CNBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Class_CNBC_2026.svg/960px-Class_CNBC_2026.svg.png" tvg-id="Class.CNBC.it" tvg-country="IT" group-title="Italy;News",Class CNBC
+#EXTINF:-1 tvg-name="Class CNBC" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/class-cnbc-it.png" tvg-id="Class.CNBC.it" tvg-country="IT" group-title="Italy;News",Class CNBC
 https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
 https://d1t2v0gs1xcf0l.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y3ddf6plueqkw/ClassCNBC_IT.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT2700002ZN
-#EXTINF:-1 tvg-name="Class TV Moda" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Class-tv-moda.png/960px-Class-tv-moda.png" tvg-country="IT" group-title="Italy;Lifestyle",Class TV Moda
+#EXTINF:-1 tvg-name="Class TV Moda" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/class-tv-moda-it.png" tvg-id="IT500010AQ" tvg-country="IT" group-title="Italy;Lifestyle",Class TV Moda
 https://www.dailymotion.com/cdn/live/video/x98rt88.m3u8?sec=3FZxZQeceI08NWbQwAxAKdpdnH8gYPtFSg2hr2m8v11-0gQsz2FldP--C6DTACA-
 https://de7w7o1fgdvs4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98ub43liqixi4/ClassTVModa_IT.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT500010AQ
 #EXTINF:-1 tvg-name="Juwelo Italia" tvg-logo="https://i.imgur.com/T3r1khc.png" tvg-country="IT" group-title="Italy;Shopping",Juwelo Italia
@@ -576,18 +576,18 @@ https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-name="Hip Hop TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC11000108G_20241022T051632SQUARE.png" tvg-id="ITBC11000108G" tvg-country="IT" group-title="Italy;Music",Hip Hop TV
 https://chili-hiphop-tv-1-it.xiaomi.wurl.tv/playlist.m3u8
 https://9ea6ba0f84904cf4b17433f6a489638b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8?ads.wurl_channel=1366&ads.wurl_name=HipHopTV&ads.coppa=0
-#EXTINF:-1 tvg-name="כאן 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/3840px-Kan11Logo.svg.png" tvg-id="channel11.il" tvg-country="IL" group-title="Israel;General",כאן
+#EXTINF:-1 tvg-name="כאן 11" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/kan11-il.png" tvg-id="channel11.il" tvg-country="IL" group-title="Israel;General",כאן
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="קשת 12" tvg-logo="https://upload.wikimedia.org/wikipedia/he/thumb/f/f0/Keshet12_2018.svg/3840px-Keshet12_2018.svg.png" tvg-id="channel12.il" tvg-country="IL" group-title="Israel;General",קשת
+#EXTINF:-1 tvg-name="קשת 12" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/keshet12-il.png" tvg-id="channel12.il" tvg-country="IL" group-title="Israel;General",קשת
 http://stream.mcquack.net/294/index.m3u8
 #EXTINF:-1 tvg-name="רשת 13" tvg-logo="https://i.imgur.com/eFM3bTq.png" tvg-id="channel13.il" tvg-country="IL" group-title="Israel;General",רשת
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
 https://dsk76kvc9kie6.cloudfront.net/media/87f59c77-03f6-4bad-a648-897e095e7360/profile/5/profileManifest.m3u8
 #EXTINF:-1 tvg-name="HOT Zone" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/hot-zone-il.png" tvg-id="hotzone.il" tvg-country="IL" group-title="Israel;Movies",HOT Zone
 http://stream.mcquack.net/379/index.m3u8
-#EXTINF:-1 tvg-name="HOT Drama" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HotNewLogo.svg/250px-HotNewLogo.svg.png" tvg-id="hothbo.il" tvg-country="IL" group-title="Israel;Movies",HOT Drama
+#EXTINF:-1 tvg-name="HOT Drama" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/hot.png" tvg-id="hothbo.il" tvg-country="IL" group-title="Israel;Movies",HOT Drama
 http://stream.mcquack.net/381/index.m3u8
-#EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/960px-KanHinuchit.svg.png" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel;Kids",כאן חינוכית
+#EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/kan-hinuchit.png" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel;Kids",כאן חינוכית
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Good Life" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/good-life-channel-il.png" tvg-id="goodlifeplus.il" tvg-country="IL" group-title="Israel;Lifestyle",החיים הטובים
 http://stream.mcquack.net/47/index.m3u8
