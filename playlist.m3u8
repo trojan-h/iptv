@@ -13,6 +13,7 @@ https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
 #EXTINF:-1 tvg-name="DELUXE MUSIC RAP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Deluxe_Rap_Logo_2023.svg/500px-Deluxe_Rap_Logo_2023.svg.png" tvg-id="DELUXERAP.de" tvg-country="DE" group-title="Germany;Music",DELUXE MUSIC RAP
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-b9wk30gah7usk.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD3800001QD
 #EXTINF:-1 tvg-name="KiKa " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kika-de.png" tvg-id="KiKA.de" tvg-country="DE" group-title="Germany;Kids",KiKa
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
 #EXTINF:-1 tvg-name="Phoenix " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/phoenix-de.png" tvg-id="phoenix.de" tvg-country="DE" group-title="Germany;News",Phoenix
@@ -30,6 +31,7 @@ https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
 https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="DELUXE MUSIC DANCE BY KONTOR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deluxe_Dance_by_Kontor_Logo_2023.svg/500px-Deluxe_Dance_by_Kontor_Logo_2023.svg.png" tvg-id="DELUXEDANCEbyKontor.de" tvg-country="DE" group-title="Germany;Music",DELUXE MUSIC DANCE BY KONTOR
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-fsj5fkarzw3mw.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE23000015Y
 #EXTINF:-1 tvg-name="BR Nord" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_BR_Fernsehen_2021.svg/500px-Logo_BR_Fernsehen_2021.svg.png" tvg-id="BRFernsehenNord.de" tvg-country="DE" group-title="Germany;General",BR Nord
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="MDR Sachsen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png" tvg-id="MDRSachsen.de" tvg-country="DE" group-title="Germany;General",MDR Sachsen
@@ -247,12 +249,8 @@ https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-vbenoqdniv2hk.m3u8?ads.ssai_
 https://xite-samsung-de-tsv2-g31rd.amagi.tv/playlist/xiteaaaaa-xite-samsung-de/playlist.m3u8?ads.coppa=0
 #EXTINF:-1 tvg-name="XITE R&B Classic Jams" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1300001XL_20250422T045303SQUARE.png" tvg-id="DE1300001XL" tvg-country="DE" group-title="Germany;Music",XITE R&B Classic Jams
 https://amg01243-xite-amg01243c30-samsung-de-7815.playouts.now.amagi.tv/playlist/amg01243-xitenetworksinternationalfast-xiternbclassicjamseu-samsungde/playlist.m3u8?ads.coppa=0
-#EXTINF:-1 tvg-name="Deluxe Dance By Kontor" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE23000015Y_20250107T024826SQUARE.png" tvg-id="DE23000015Y" tvg-country="DE" group-title="Germany;Music",Deluxe Dance By Kontor
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-fsj5fkarzw3mw.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE23000015Y
 #EXTINF:-1 tvg-name="Deluxe Deutschpop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA150003050_20250107T024034SQUARE.png" tvg-id="DEBA150003050" tvg-country="DE" group-title="Germany;Music",Deluxe Deutschpop
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13efa-2f4a-7f15-a525-b075dd827ac3/master.m3u8?country=de
-#EXTINF:-1 tvg-name="DELUXE RAP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD3800001QD_20250107T024317SQUARE.png" tvg-id="DEBD3800001QD" tvg-country="DE" group-title="Germany;Music",DELUXE RAP
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-b9wk30gah7usk.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD3800001QD
 #EXTINF:-1 tvg-name="Deluxe Winter" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE340000678_20261124T073911SQUARE.png" tvg-id="DE340000678" tvg-country="DE" group-title="Germany;Music",Deluxe Winter
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13ef9-00de-7bc9-b6ac-a16586ef5807/master.m3u8?country=de
 #EXTINF:-1 tvg-name="X-MAS Mix" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD3700001YD_20261110T043047SQUARE.png" tvg-id="DEBD3700001YD" tvg-country="DE" group-title="Germany;Music",X-MAS Mix
