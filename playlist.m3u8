@@ -95,9 +95,6 @@ https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8
 https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
 #EXTINF:-1 tvg-name="MC TV" tvg-id="MCTV.de@HD" tvg-country="DE" group-title="Germany;Entertainment",MC TV
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
-#EXTINF:-1 tvg-name="Motorvision TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/motorvision-tv-de.png" tvg-id="Motorvision.de" tvg-country="DE" group-title="Germany;Lifestyle",Motorvision TV
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-oape6q37qvlq2.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD2600005U6
 #EXTINF:-1 tvg-name="Just Cooking" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/just-cooking-de.png" tvg-id="JUSTCOOKING.de" tvg-country="DE" group-title="Germany;Lifestyle",Just Cooking
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a11d53-de43-7bbd-9725-48edd5f98ded/master.m3u8?country=de
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nickelodeon-de.png" tvg-id="Nickelodeon.de" tvg-country="DE" group-title="Germany;Kids",Nickelodeon
