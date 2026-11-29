@@ -1,3 +1,4 @@
+#EXTM3U x-tvg-url="https://i.mjh.nz/SamsungTVPlus/de.xml.gz"
 #EXTINF:-1 tvg-name="DELUXE MUSIC" tvg-logo="https://i.imgur.com/E65GQN9.png" tvg-id="DELUXEMUSIC.de" tvg-country="DE" group-title="Germany;Music",DELUXE MUSIC
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 tvg-name="Das Erste " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/das-erste-de.png" tvg-id="DasErste.de" tvg-country="DE" group-title="Germany;General",Das Erste
@@ -20,6 +21,7 @@ https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-name="Welt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/welt-de.png" tvg-id="WELT.de" tvg-country="DE" group-title="Germany;News",Welt
 https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-4up7zvpiyan35.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE2200005GX
 #EXTINF:-1 tvg-name="ZDFinfo " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-info-de.png" tvg-id="ZDFinfo.de" tvg-country="DE" group-title="Germany;Documentary",ZDFinfo
 https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
 #EXTINF:-1 tvg-name="ZDFneo " tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-neo-de.png" tvg-id="ZDFneo.de" tvg-country="DE" group-title="Germany;Movies",ZDFneo
@@ -68,6 +70,7 @@ https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
 #EXTINF:-1 tvg-name="Deluxe Lounge" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/deluxe-lounge-de.png" tvg-id="DELUXELOUNGE.de" tvg-country="DE" group-title="Germany;Music",Deluxe Lounge
 https://jmp2.uk/stvp-CHAJ0500413A
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13efc-d148-7ff7-8742-587266a342e2/master.m3u8?country=de
 #EXTINF:-1 tvg-name="DMF" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dmf-de.png" tvg-id="DMF.de" tvg-country="DE" group-title="Germany;Music",DMF
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-name="Dokusat" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dokusat-de.png" tvg-id="DOKUSAT.de" tvg-country="DE" group-title="Germany;Documentary",Dokusat
@@ -94,6 +97,7 @@ https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-name="Motorvision TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/motorvision-tv-de.png" tvg-id="Motorvision.de" tvg-country="DE" group-title="Germany;Lifestyle",Motorvision TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-oape6q37qvlq2.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD2600005U6
 #EXTINF:-1 tvg-name="Just Cooking" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/just-cooking-de.png" tvg-id="JUSTCOOKING.de" tvg-country="DE" group-title="Germany;Lifestyle",Just Cooking
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a11d53-de43-7bbd-9725-48edd5f98ded/master.m3u8?country=de
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nickelodeon-de.png" tvg-id="Nickelodeon.de" tvg-country="DE" group-title="Germany;Kids",Nickelodeon
@@ -118,6 +122,7 @@ https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
 http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
 #EXTINF:-1 tvg-name="Terra Mater WILD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/terra-mater-wild-de.png" tvg-id="TerraMaterWILD.de" tvg-country="DE" group-title="Germany;Documentary",Terra Mater WILD
 https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
+https://cba3ea4d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8?ads.wurl_channel=1591&ads.wurl_name=TerraMaterWild&ads.coppa=0
 #EXTINF:-1 tvg-name="TV Ingolstadt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tv-ingolstadt-de.png" tvg-id="tvingolstadt.de" tvg-country="DE" group-title="Germany;Regional",TV Ingolstadt
 https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Volksmusik TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/volksmusik-tv-de.png" tvg-id="VolksmusikTV.de" tvg-country="DE" group-title="Germany;Music",Volksmusik TV
@@ -148,6 +153,137 @@ https://oneadriaapp.b-cdn.net/1080p/index.m3u8
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
 #EXTINF:-1 tvg-name="More Than Sports TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/more-than-sports-tv-de.png" tvg-id="MoreThanSportsTV.de" tvg-country="DE" group-title="Germany;Sports",More Than Sports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-tddc8hfq4c26y.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD26000034M
+#EXTINF:-1 tvg-name="BBC Earth" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3200001RI_20250107T024804SQUARE.png" tvg-id="DE3200001RI" tvg-country="DE" group-title="Germany;Documentary",BBC Earth
+https://amg00793-amg00793c19-samsung-de-4764.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthgermany-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="BBC History" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2900003ED_20250107T024809SQUARE.png" tvg-id="DE2900003ED" tvg-country="DE" group-title="Germany;Documentary",BBC History
+https://amg00793-amg00793c32-samsung-de-4961.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbchistorygermanysamsungde-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="CURIOSITY Now" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA3300014CV_20250107T024303SQUARE.png" tvg-id="DEBA3300014CV" tvg-country="DE" group-title="Germany;Documentary",CURIOSITY Now
+https://dfb3456a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9DdXJpb3NpdHlOb3dfSExT/playlist.m3u8?ads.wurl_channel=1514&ads.wurl_name=CuriosityNow&ads.coppa=0
+#EXTINF:-1 tvg-name="Terra X" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC3000003IG_20261124T073916SQUARE.png" tvg-id="DEBC3000003IG" tvg-country="DE" group-title="Germany;Documentary",Terra X
+https://d18an2yrr1zv25.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kxs9pdt56ts0g/TerraX_DE.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBC3000003IG
+#EXTINF:-1 tvg-name="N24 Doku" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2200004KN_20260428T031458SQUARE.png" tvg-id="DE2200004KN" tvg-country="DE" group-title="Germany;Documentary",N24 Doku
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-8t1fwm0w9ukwo.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE2200004KN
+#EXTINF:-1 tvg-name="SPIEGEL TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAK0500441A_20250318T040635SQUARE.png" tvg-id="DEAK0500441A" tvg-country="DE" group-title="Germany;Documentary",SPIEGEL TV
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13c43-e4d5-72d1-936f-68d7b7e3ebca/master.m3u8?country=de
+#EXTINF:-1 tvg-name="SPIEGEL TV Konflikte" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ2900001NG_20250107T024403SQUARE.png" tvg-id="DEAJ2900001NG" tvg-country="DE" group-title="Germany;Documentary",SPIEGEL TV Konflikte
+https://48955894.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9TcGllZ2VsVFZLb25mbGlrdGVfSExT/playlist.m3u8?ads.wurl_channel=1515&ads.wurl_name=SpiegelTVKonflikte&ads.coppa=0
+#EXTINF:-1 tvg-name="Spiegel TV action+crime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1400003DP_20250422T045258SQUARE.png" tvg-id="DE1400003DP" tvg-country="DE" group-title="Germany;Documentary",Spiegel TV action+crime
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13c49-d10b-7b66-bc16-695b14ba7772/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Xplore" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ0500422A_20250107T024224SQUARE.png" tvg-id="DEAJ0500422A" tvg-country="DE" group-title="Germany;Documentary",Xplore
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a0f6a5-7317-7c8b-94d9-c7cc30e1429a/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Wilder Planet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA3300042XG_20261124T073842SQUARE.png" tvg-id="DEBA3300042XG" tvg-country="DE" group-title="Germany;Documentary",Wilder Planet
+https://amg00477-samsunguk-wilderplanet-samsunguk-samsunguk-yt0go.amagi.tv/playlist/amg00477-samsunguk-wilderplanet-samsunguk-samsunguk/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="NatureTime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE21000013K_20251111T014012SQUARE.png" tvg-id="DE21000013K" tvg-country="DE" group-title="Germany;Documentary",NatureTime
+https://amg01515-amg01515c48-samsung-de-9435.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01515-blueskyeentertainment-naturetimeemeadeu-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="One Terra" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA15000227H_20250107T023945SQUARE.png" tvg-id="DEBA15000227H" tvg-country="DE" group-title="Germany;Documentary",One Terra
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a0f6a7-3b13-7641-8b71-d3c6f8d88c2d/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Love the Planet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC4700004VZ_20250107T024340SQUARE.png" tvg-id="DEBC4700004VZ" tvg-country="DE" group-title="Germany;Documentary",Love the Planet
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01821-lovetvchannels-lovetheplanetdesamsung-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Tierwelt" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ0500423A_20250107T024203SQUARE.png" tvg-id="DEAJ0500423A" tvg-country="DE" group-title="Germany;Documentary",Tierwelt
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13eff-7e38-7c95-a15b-de0ca6569755/master.m3u8?country=de
+#EXTINF:-1 tvg-name="ARD Plus Zoo" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1200008U3_20261102T065953SQUARE.png" tvg-id="DE1200008U3" tvg-country="DE" group-title="Germany;Documentary",ARD Plus Zoo
+https://95687afe.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9BUkRQbHVzWm9vX0hMUw/playlist.m3u8?ads.wurl_channel=2230&ads.wurl_name=ARDPlusZoo&ads.coppa=0
+#EXTINF:-1 tvg-name="Space Live" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE8000012L_20260901T053605SQUARE.png" tvg-id="DE8000012L" tvg-country="DE" group-title="Germany;Documentary",Space Live
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-qsyz19bu1tcb8.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE8000012L
+#EXTINF:-1 tvg-name="Mark Rober TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4100001GN_20251111T014009SQUARE.png" tvg-id="DE4100001GN" tvg-country="DE" group-title="Germany;Documentary",Mark Rober TV
+https://d3f4pisu43gxke.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-emq81sh4mpsx3/playlist.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE4100001GN
+#EXTINF:-1 tvg-name="Tempora" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAK0500450A_20250107T024019SQUARE.png" tvg-id="DEAK0500450A" tvg-country="DE" group-title="Germany;Documentary",Tempora
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a10de8-b3f1-7264-b3ae-55c2bcbc5c3c/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Moconomy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA1500009ZY_20250107T023932SQUARE.png" tvg-id="DEBA1500009ZY" tvg-country="DE" group-title="Germany;Documentary",Moconomy
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a0f6a8-b251-7118-9904-1447fdfcd3b0/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Höhenrausch" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA15000298V_20250722T005341SQUARE.png" tvg-id="DEBA15000298V" tvg-country="DE" group-title="Germany;Documentary",Höhenrausch
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a0f6a1-f85d-7c0a-bd5b-a2d41bb54b4f/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Stadt Land Kunst" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2800003GT_20261006T034619SQUARE.png" tvg-id="DE2800003GT" tvg-country="DE" group-title="Germany;Documentary",Stadt Land Kunst
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-86gjz8fw6xfq5.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE2800003GT
+#EXTINF:-1 tvg-name="DDR TV-Archiv" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2400001DK_20260818T050213SQUARE.png" tvg-id="DE2400001DK" tvg-country="DE" group-title="Germany;Documentary",DDR TV-Archiv
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13ef7-324a-7dca-b5ef-f08136233fa7/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Royalworld – Adel & Dynastien" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD2700003W5_20250107T024714SQUARE.png" tvg-id="DEBD2700003W5" tvg-country="DE" group-title="Germany;Documentary",Royalworld – Adel & Dynastien
+https://db827e6b60ab4e09b8769cc0c96d286c.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-de_Royalworld/playlist.m3u8?ads.wurl_channel=1621&ads.wurl_name=Royalworld&ads.coppa=0
+#EXTINF:-1 tvg-name="Ax Men – Die Holzfäller" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE46000025H_20260622T101720SQUARE.png" tvg-id="DE46000025H" tvg-country="DE" group-title="Germany;Documentary",Ax Men – Die Holzfäller
+https://amg26277-amg26277c9-samsung-gb-10841.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg26277-aeusainternational-axmengermany-samsunggb/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Swamp People – Überleben im Sumpf" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4600003OS_20260224T025342SQUARE.png" tvg-id="DE4600003OS" tvg-country="DE" group-title="Germany;Documentary",Swamp People – Überleben im Sumpf
+https://amg26277-amg26277c8-samsung-gb-10840.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg26277-aeusainternational-swamppeoplesubfeed-samsunggb/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="The Wicked Tuna Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC220000422_20250107T024428SQUARE.png" tvg-id="DEBC220000422" tvg-country="DE" group-title="Germany;Documentary",The Wicked Tuna Channel
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-wickedtunade-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Fluss Monsters" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3700001F7_20250819T033047SQUARE.png" tvg-id="DE3700001F7" tvg-country="DE" group-title="Germany;Documentary",Fluss Monsters
+https://amg00654-itv-amg00654c3-samsung-de-5235.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-rivermonstergermany-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Destination 360" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2500002B5_20261026T041937SQUARE.png" tvg-id="DE2500002B5" tvg-country="DE" group-title="Germany;Documentary",Destination 360
+https://87fe2ec8.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2Ftc3VuZy1kZV9EZXN0aW5hdGlvbjM2MERFX0hMUw/playlist.m3u8?ads.wurl_channel=2373&ads.wurl_name=Destination360DE&ads.coppa=0
+#EXTINF:-1 tvg-name="ZDF kocht!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1200009JX_20261124T073924SQUARE.png" tvg-id="DE1200009JX" tvg-country="DE" group-title="Germany;Lifestyle",ZDF kocht!
+https://amg00069-amg00069c6-amgplt0008.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00069-amg00069c6-amgplt0008/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="ZDF Zuhause" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE12000100M_20261110T043057SQUARE.png" tvg-id="DE12000100M" tvg-country="DE" group-title="Germany;Lifestyle",ZDF Zuhause
+https://amg00771-amg00771c21-amgplt0008.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00771-amg00771c21-amgplt0008/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="The Jamie Oliver Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE200003PX_20261110T043039SQUARE.png" tvg-id="DE200003PX" tvg-country="DE" group-title="Germany;Lifestyle",The Jamie Oliver Channel
+https://d30hb7kfcyzxzx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-83pdr7s5nbkok/TheJamieOliver_DE.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE200003PX
+#EXTINF:-1 tvg-name="BBC Lifestyle" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2800004RR_20260929T102411SQUARE.png" tvg-id="DE2800004RR" tvg-country="DE" group-title="Germany;Lifestyle",BBC Lifestyle
+https://amg22077-amg22077c60-amgplt0008.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg22077-amg22077c60-amgplt0008/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Landlust TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1100001CQ_20250107T024855SQUARE.png" tvg-id="DE1100001CQ" tvg-country="DE" group-title="Germany;Lifestyle",Landlust TV
+https://dqf6jwc0t4sty.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1xwdyokzpezgd/Landlust_TV_DE.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE1100001CQ
+#EXTINF:-1 tvg-name="Bob Ross: Die Freude am Malen" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE160000644_20260210T035727SQUARE.png" tvg-id="DE160000644" tvg-country="DE" group-title="Germany;Lifestyle",Bob Ross: Die Freude am Malen
+https://cbc7c7db8ea94d998bfe3aada926831a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-de_BobRossDieFreudeamMalen/playlist.m3u8?ads.wurl_channel=2034&ads.wurl_name=BobRossDieFreudeamMalen&ads.coppa=0
+#EXTINF:-1 tvg-name="auto motor und sport" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAK0500452A_20250107T024026SQUARE.png" tvg-id="DEAK0500452A" tvg-country="DE" group-title="Germany;Lifestyle",auto motor und sport
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a0f698-6084-7092-9e5e-aed5ec02e03d/master.m3u8?country=de
+#EXTINF:-1 tvg-name="GRIP – Das Motormagazin" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE32000121N_20260528T054420SQUARE.png" tvg-id="DE32000121N" tvg-country="DE" group-title="Germany;Lifestyle",GRIP – Das Motormagazin
+https://a93c9cb7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9HUklQLURhc01vdG9ybWFnYXppbl9ITFM/playlist.m3u8?ads.wurl_channel=2165&ads.wurl_name=GRIP-DasMotormagazin&ads.coppa=0
+#EXTINF:-1 tvg-name="Motorvision Classic" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD2600004U7_20250107T024350SQUARE.png" tvg-id="DEBD2600004U7" tvg-country="DE" group-title="Germany;Lifestyle",Motorvision Classic
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-b6udmchljnoej.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD2600004U7
+#EXTINF:-1 tvg-name="Car City Adventures" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2000004BG_20250107T024816SQUARE.png" tvg-id="DE2000004BG" tvg-country="DE" group-title="Germany;Lifestyle",Car City Adventures
+https://d39cercsbaavbw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-o8nbwykvjaevc/master.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE2000004BG
+#EXTINF:-1 tvg-name="Wheels & Steel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1000003CQ_20260528T054542SQUARE.png" tvg-id="DE1000003CQ" tvg-country="DE" group-title="Germany;Lifestyle",Wheels & Steel
+https://c42f2b6d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9XaGVlbHNTdGVlbERFX0hMUw/playlist.m3u8?ads.wurl_channel=2213&ads.wurl_name=Wheels%26SteelDE&ads.coppa=0
+#EXTINF:-1 tvg-name="just.fishing" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ0500428A_20260818T050233SQUARE.png" tvg-id="DEAJ0500428A" tvg-country="DE" group-title="Germany;Lifestyle",just.fishing
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13c36-38e6-7fbd-bf71-1e1677b99471/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Comedy & Shows" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3400003PW_20251013T054848SQUARE.png" tvg-id="DE3400003PW" tvg-country="DE" group-title="Germany;Entertainment",Comedy & Shows
+https://5877e846.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9Db21lZHlhbmRTaG93c19ITFM/playlist.m3u8?ads.wurl_channel=2060&ads.wurl_name=ComedyandShows&ads.coppa=0
+#EXTINF:-1 tvg-name="Free Comedy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1200001JW_20250107T024838SQUARE.png" tvg-id="DE1200001JW" tvg-country="DE" group-title="Germany;Entertainment",Free Comedy
+https://amg00771-amg00771c2-samsung-de-3196.playouts.now.amagi.tv/playlist/amg00771-kochfilmsfast-freecomedy-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Sony One Comedy TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3000016Q_20260421T123551SQUARE.png" tvg-id="DE3000016Q" tvg-country="DE" group-title="Germany;Entertainment",Sony One Comedy TV
+https://d1yeqj8gindd2r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6fyhftug62m21/out/v1/0816140a744a448897590a123649a965/HLS_CMAF_DRM/index.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE3000016Q
+#EXTINF:-1 tvg-name="Sony One Comedy HITS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE300002CL_20260421T123554SQUARE.png" tvg-id="DE300002CL" tvg-country="DE" group-title="Germany;Entertainment",Sony One Comedy HITS
+https://d1331bcfmf4h4p.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-50kcrs1mf2o4s/out/v1/103ee2726aa94e9491de086d5ec4e33d/HLS_CMAF_DRM/index.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE300002CL
+#EXTINF:-1 tvg-name="Stromberg" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE32000175T_20260622T101742SQUARE.png" tvg-id="DE32000175T" tvg-country="DE" group-title="Germany;Entertainment",Stromberg
+https://426c4bd7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9TdHJvbWJlcmdfSExT/playlist.m3u8?ads.wurl_channel=2050&ads.wurl_name=Stromberg&ads.coppa=0
+#EXTINF:-1 tvg-name="Pastewka" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3200016QF_20250909T014605SQUARE.png" tvg-id="DE3200016QF" tvg-country="DE" group-title="Germany;Entertainment",Pastewka
+https://6baccc5d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9QYXN0ZXdrYV9ITFM/playlist.m3u8?ads.wurl_channel=2049&ads.wurl_name=Pastewka&ads.coppa=0
+#EXTINF:-1 tvg-name="Ladykracher" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3200015MJ_20260707T050301SQUARE.png" tvg-id="DE3200015MJ" tvg-country="DE" group-title="Germany;Entertainment",Ladykracher
+https://b65bae68.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9MYWR5a3JhY2hlcl9ITFM/playlist.m3u8?ads.wurl_channel=2015&ads.wurl_name=Ladykracher&ads.coppa=0
+#EXTINF:-1 tvg-name="Horror Comedy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3800001CR_20251111T013957SQUARE.png" tvg-id="DE3800001CR" tvg-country="DE" group-title="Germany;Entertainment",Horror Comedy
+https://47950a406c9643c9853854ff6e43cc3e.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-de_HorrorComedy/playlist.m3u8?ads.wurl_channel=2044&ads.wurl_name=HorrorComedy&ads.coppa=0
+#EXTINF:-1 tvg-name="Vevo Pop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC2100001ZJ_20250107T024435SQUARE.png" tvg-id="DEBC2100001ZJ" tvg-country="DE" group-title="Germany;Music",Vevo Pop
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-rlihlnt0ibw3v.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBC2100001ZJ
+#EXTINF:-1 tvg-name="Vevo Schlager Pop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC21000022L_20250107T024438SQUARE.png" tvg-id="DEBC21000022L" tvg-country="DE" group-title="Germany;Music",Vevo Schlager Pop
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-792qubs4qxbux.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBC21000022L
+#EXTINF:-1 tvg-name="Vevo Weihnachten" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3600001DU_20261117T041709SQUARE.png" tvg-id="DE3600001DU" tvg-country="DE" group-title="Germany;Music",Vevo Weihnachten
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-vbenoqdniv2hk.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE3600001DU
+#EXTINF:-1 tvg-name="XITE Hits" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA2200007V6_20251013T054833SQUARE.png" tvg-id="DEBA2200007V6" tvg-country="DE" group-title="Germany;Music",XITE Hits
+https://xite-samsung-de-tsv2-g31rd.amagi.tv/playlist/xiteaaaaa-xite-samsung-de/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="XITE R&B Classic Jams" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1300001XL_20250422T045303SQUARE.png" tvg-id="DE1300001XL" tvg-country="DE" group-title="Germany;Music",XITE R&B Classic Jams
+https://amg01243-xite-amg01243c30-samsung-de-7815.playouts.now.amagi.tv/playlist/amg01243-xitenetworksinternationalfast-xiternbclassicjamseu-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Deluxe Dance By Kontor" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE23000015Y_20250107T024826SQUARE.png" tvg-id="DE23000015Y" tvg-country="DE" group-title="Germany;Music",Deluxe Dance By Kontor
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-fsj5fkarzw3mw.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE23000015Y
+#EXTINF:-1 tvg-name="Deluxe Deutschpop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA150003050_20250107T024034SQUARE.png" tvg-id="DEBA150003050" tvg-country="DE" group-title="Germany;Music",Deluxe Deutschpop
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13efa-2f4a-7f15-a525-b075dd827ac3/master.m3u8?country=de
+#EXTINF:-1 tvg-name="DELUXE RAP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD3800001QD_20250107T024317SQUARE.png" tvg-id="DEBD3800001QD" tvg-country="DE" group-title="Germany;Music",DELUXE RAP
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-b9wk30gah7usk.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD3800001QD
+#EXTINF:-1 tvg-name="Deluxe Winter" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE340000678_20261124T073911SQUARE.png" tvg-id="DE340000678" tvg-country="DE" group-title="Germany;Music",Deluxe Winter
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13ef9-00de-7bc9-b6ac-a16586ef5807/master.m3u8?country=de
+#EXTINF:-1 tvg-name="X-MAS Mix" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD3700001YD_20261110T043047SQUARE.png" tvg-id="DEBD3700001YD" tvg-country="DE" group-title="Germany;Music",X-MAS Mix
+https://d18hykqhrby2ab.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gn1caiponx153/XMASMix_DE.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DEBD3700001YD
+#EXTINF:-1 tvg-name="GoldStar TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAK0500445A_20250506T021116SQUARE.png" tvg-id="DEAK0500445A" tvg-country="DE" group-title="Germany;Music",GoldStar TV
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13c59-abce-7bd9-b06e-51a8fc5f5e94/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Metal.Rocks" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4400001TO_20260609T042521SQUARE.png" tvg-id="DE4400001TO" tvg-country="DE" group-title="Germany;Music",Metal.Rocks
+https://amg00771-amg00771c5-samsung-de-11623.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Rolling Stones Takeover" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE700004H4_20260707T052825SQUARE.png" tvg-id="DE700004H4" tvg-country="DE" group-title="Germany;Music",Rolling Stones Takeover
+https://amg30785-amg30785c1-amgplt0008.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg30785-amg30785c1-amgplt0008/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="Trace Urban" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA3300030O1_20250107T024248SQUARE.png" tvg-id="DEBA3300030O1" tvg-country="DE" group-title="Germany;Music",Trace Urban
+https://amg01131-tracetv-traceurbande-samsungde-jxa3n.amagi.tv/playlist/amg01131-tracetv-traceurbande-samsungde/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-name="CJ ENM K-POP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3900002R1_20260915T035250SQUARE.png" tvg-id="DE3900002R1" tvg-country="DE" group-title="Germany;Music",CJ ENM K-POP
+https://d3pownkmx1wzf3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nfl1ekfpr1ewf/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE3900002R1
+#EXTINF:-1 tvg-name="SMTOWN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1000002V4_20260929T040342SQUARE.png" tvg-id="DE1000002V4" tvg-country="DE" group-title="Germany;Music",SMTOWN
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mmypskkm59yaz.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE1000002V4
+#EXTINF:-1 tvg-name="Top Gear" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2400002VA_20250107T024431SQUARE.png" tvg-id="DE2400002VA" tvg-country="DE" group-title="Germany;Lifestyle",Top Gear
+https://amg00793-amg00793c14-samsung-de-4055.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-topgeargermanysamsungde-samsungde/playlist.m3u8?ads.coppa=0
 #EXTINF:-1 tvg-name="RTL 102.5" tvg-logo="https://i.imgur.com/KdissvS.png" tvg-id="RTL.102.5.HD.it" tvg-country="IT" group-title="Italy;Music",RTL 102.5
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
 #EXTINF:-1 tvg-name="RadioItaliaTV" tvg-logo="https://i.imgur.com/4VCEJuJ.png" tvg-id="Radio.Italia.TV.HD.it" tvg-country="IT" group-title="Italy;Music",RadioItaliaTV
