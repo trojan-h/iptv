@@ -585,6 +585,7 @@ https://9ea6ba0f84904cf4b17433f6a489638b.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-name="כאן 11" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/kan11-il.png" tvg-id="channel11.il" tvg-country="IL" group-title="Israel;General",כאן
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="קשת 12" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/keshet12-il.png" tvg-id="channel12.il" tvg-country="IL" group-title="Israel;General",קשת
+https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8
 http://stream.mcquack.net/294/index.m3u8
 #EXTINF:-1 tvg-name="רשת 13" tvg-logo="https://i.imgur.com/eFM3bTq.png" tvg-id="channel13.il" tvg-country="IL" group-title="Israel;General",רשת
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
