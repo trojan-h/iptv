@@ -208,6 +208,12 @@ https://dqf6jwc0t4sty.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://cbc7c7db8ea94d998bfe3aada926831a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-de_BobRossDieFreudeamMalen/playlist.m3u8?ads.wurl_channel=2034&ads.wurl_name=BobRossDieFreudeamMalen&ads.coppa=0
 #EXTINF:-1 tvg-name="just.fishing" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ0500428A_20260818T050233SQUARE.png" tvg-id="DEAJ0500428A" tvg-country="DE" group-title="Germany;Lifestyle",just.fishing
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13c36-38e6-7fbd-bf71-1e1677b99471/master.m3u8?country=de
+#EXTINF:-1 tvg-name="Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE22000012Y_20261020T135512SQUARE.png" tvg-id="DE22000012Y" tvg-country="DE" group-title="Germany;Lifestyle",Fireplace Vibes
+https://d1nano71w75844.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l9jkfe3f6kawn/Fireplace_4K_SONO20.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE22000012Y
+https://ddyxlqywf7dsc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c81y93nh6fbjn/Fireplace_4K_SONO20.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT2200001FW
+#EXTINF:-1 tvg-name="Ocean Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1800011L9_20261020T135422SQUARE.png" tvg-id="DE1800011L9" tvg-country="DE" group-title="Germany;Lifestyle",Ocean Vibes
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-86ykdrq4qeqi2.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=DE1800011L9
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mebgkamhtseq0.m3u8?ads.ssai_vendor=SSSLIVE&ads.service_id=IT18000076Y
 #EXTINF:-1 tvg-name="Comedy & Shows" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3400003PW_20251013T054848SQUARE.png" tvg-id="DE3400003PW" tvg-country="DE" group-title="Germany;Entertainment",Comedy & Shows
 https://5877e846.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9Db21lZHlhbmRTaG93c19ITFM/playlist.m3u8?ads.wurl_channel=2060&ads.wurl_name=ComedyandShows&ads.coppa=0
 #EXTINF:-1 tvg-name="Free Comedy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1200001JW_20250107T024838SQUARE.png" tvg-id="DE1200001JW" tvg-country="DE" group-title="Germany;Entertainment",Free Comedy
