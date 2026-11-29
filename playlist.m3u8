@@ -624,11 +624,49 @@ http://stream.mcquack.net/46/index.m3u8
 http://stream.mcquack.net/377/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ 9 (Kanal 9)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/channel9-il.png" tvg-id="channel9.il" tvg-country="IL" group-title="Israel;General",ערוץ 9
 https://contact.gostreaming.tv/Con-11/index.m3u8
-#EXTINF:-1 tvg-name="Relaxing Nature 4K" tvg-id="Relaxing.Nature" tvg-language="eng" group-title="Israel;Other",Relaxing Nature 4K
-http://stream.mcquack.net/459/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ הקומדיות (Comedy Channel)" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" tvg-country="IL" group-title="Israel;Entertainment",ערוץ הקומדיות
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ הריאליטי (Reality Channel)" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" tvg-id="reality.il" tvg-country="IL" group-title="Israel;Entertainment",ערוץ הריאליטי
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ הנופש (Vacation Channel)" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" tvg-id="norfesh.il" tvg-country="IL" group-title="Israel;Lifestyle",ערוץ הנופש
 https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8
+#EXTINF:-1 tvg-name="ספורט 5 (Sport 5)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/5sport-il.png" tvg-id="sport5.il" tvg-country="IL" group-title="Israel;Sports",Sport 5
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ספורט 5 פלוס (Sport 5 Plus)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/5plus-il.png" tvg-id="sport5plus.il" tvg-country="IL" group-title="Israel;Sports",Sport 5 Plus
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ספורט 5 לייב (Sport 5 Live)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/5live-il.png" tvg-id="sport5live.il" tvg-country="IL" group-title="Israel;Sports",Sport 5 Live
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ספורט 5 סטארס (Sport 5 Stars)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/5stars-il.png" tvg-id="sport5stars.il" tvg-country="IL" group-title="Israel;Sports",Sport 5 Stars
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ספורט 5 גולד (Sport 5 Gold)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/5gold-il.png" tvg-id="sport5gold.il" tvg-country="IL" group-title="Israel;Sports",Sport 5 Gold
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ספורט 5 מקס (Sport 5 Max)" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" tvg-country="IL" group-title="Israel;Sports",Sport 5 Max
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ספורט 5 4K (Sport 5 4K)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/5sport4k-il.png" tvg-id="sport54k.il" tvg-country="IL" group-title="Israel;Sports",Sport 5 4K
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ONE 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/one2-il.png" tvg-id="one2.il" tvg-country="IL" group-title="Israel;Sports",ONE 2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="One Doco" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/one-doco-il.png" tvg-id="onedoco.il" tvg-country="IL" group-title="Israel;Sports",One Doco
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="One Edge" tvg-logo="https://images.open-epg.com/x1761.png" tvg-id="oneedge.il" tvg-country="IL" group-title="Israel;Sports",One Edge
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ערוץ הילדים (Kids Channel)" tvg-logo="https://i.imgur.com/n1KusFW.png" tvg-id="kids.il" tvg-country="IL" group-title="Israel;Kids",ערוץ הילדים
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Junior" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/junior-channel-il.png" tvg-id="junior.il" tvg-country="IL" group-title="Israel;Kids",Junior
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Foody" tvg-logo="https://images.open-epg.com/18748363.png" tvg-id="foody.il" tvg-country="IL" group-title="Israel;Lifestyle",Foody
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Music IL" tvg-logo="https://i.imgur.com/tTVOc31.png" tvg-id="music.il" tvg-country="IL" group-title="Israel;Music",Music IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ויוה איסטנבול (Viva Istanbul)" tvg-logo="https://cdn.epg.one/img2/88006.png" tvg-id="vivainstanbul.il" tvg-country="IL" group-title="Israel;Movies",ויוה איסטנבול
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ויוה (Viva Telenovelas)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/viva-il.png" tvg-id="viva.il" tvg-country="IL" group-title="Israel;Movies",ויוה
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Shelanu TV" tvg-logo="https://i.imgur.com/UVz2Ojq.png" tvg-country="IL" group-title="Israel;General",Shelanu TV
+https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8
+#EXTINF:-1 tvg-name="The Israeli Network" tvg-logo="https://i.imgur.com/wOsArb9.png" tvg-country="IL" group-title="Israel;General",The Israeli Network
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="i24NEWS English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/i24-news-il.png" tvg-id="i24english.il" tvg-country="IL" group-title="Israel;News",i24NEWS English
+https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-name="i24NEWS Français" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/i24-news-il.png" tvg-id="i24french.il" tvg-country="IL" group-title="Israel;News",i24NEWS Français
+https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
