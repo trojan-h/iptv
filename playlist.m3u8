@@ -592,11 +592,11 @@ https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/in
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/66d4ac8748ce4a9298b4e40e48d1ae2f/index.m3u8
 https://dsk76kvc9kie6.cloudfront.net/media/87f59c77-03f6-4bad-a648-897e095e7360/profile/5/profileManifest.m3u8
-#EXTINF:-1 tvg-name="HOT Zone" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/hot-zone-il.png" tvg-id="hotzone.il" tvg-country="IL" group-title="Israel;Movies",HOT Zone
+#EXTINF:-1 tvg-name="HOT Zone" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/hot-zone.png" tvg-id="hotzone.il" tvg-country="IL" group-title="Israel;Movies",HOT Zone
 http://stream.mcquack.net/379/index.m3u8
-#EXTINF:-1 tvg-name="HOT Drama" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/hot.png" tvg-id="hothbo.il" tvg-country="IL" group-title="Israel;Movies",HOT Drama
+#EXTINF:-1 tvg-name="HOT Drama" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/hot.png?v=2" tvg-id="hothbo.il" tvg-country="IL" group-title="Israel;Movies",HOT Drama
 http://stream.mcquack.net/381/index.m3u8
-#EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/kan-hinuchit.png" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel;Kids",כאן חינוכית
+#EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/kan-hinuchit.png?v=2" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel;Kids",כאן חינוכית
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Good Life" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/good-life-channel-il.png" tvg-id="goodlifeplus.il" tvg-country="IL" group-title="Israel;Lifestyle",החיים הטובים
 http://stream.mcquack.net/47/index.m3u8
@@ -612,12 +612,12 @@ https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-name="כנסת 99 (Knesset)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/knesset-channel-il.png" tvg-id="knesset.il" tvg-country="IL" group-title="Israel;News",כנסת 99 
 https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8
 http://stream.mcquack.net/48/index.m3u8
-#EXTINF:-1 tvg-name="ויוה פרימיום (Viva Premium)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/viva-premium-il.png" tvg-id="vivapremium.il" tvg-country="IL" group-title="Israel;Movies",ויוה פרימיום
+#EXTINF:-1 tvg-name="ויוה פרימיום (Viva Premium)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/viva-premium.png" tvg-id="vivapremium.il" tvg-country="IL" group-title="Israel;Movies",ויוה פרימיום
 http://stream.mcquack.net/43/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ 24 (Kanal 24)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/channel-24-il.png" tvg-id="tve.il" tvg-country="IL" group-title="Israel;Music",ערוץ 24
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/ch24live/index.m3u8
 http://stream.mcquack.net/42/index.m3u8
-#EXTINF:-1 tvg-name="ערוץ 16 (Kanal 16)" tvg-logo="https://ch16israel.vod.immergo.tv/ch16israel/uploaded/bfbd4781-67a7-437e-8f7e-898a5cbc4ab4.png" tvg-id="" tvg-country="IL" group-title="Israel;General",ערוץ 16
+#EXTINF:-1 tvg-name="ערוץ 16 (Kanal 16)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/channel-16.png" tvg-id="" tvg-country="IL" group-title="Israel;General",ערוץ 16
 https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="ערוץ הכלכלה (Wirtschaft)" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/fcae54b630b544d882529d959580077b/version/0" tvg-id="finance.il" tvg-country="IL" group-title="Israel;News",ערוץ הכלכלה
@@ -666,7 +666,7 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="ויוה איסטנבול (Viva Istanbul)" tvg-logo="https://cdn.epg.one/img2/88006.png" tvg-id="vivainstanbul.il" tvg-country="IL" group-title="Israel;Movies",ויוה איסטנבול
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="ויוה (Viva Telenovelas)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/viva-il.png" tvg-id="viva.il" tvg-country="IL" group-title="Israel;Movies",ויוה
+#EXTINF:-1 tvg-name="ויוה (Viva Telenovelas)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/viva.png" tvg-id="viva.il" tvg-country="IL" group-title="Israel;Movies",ויוה
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Shelanu TV" tvg-logo="https://i.imgur.com/UVz2Ojq.png" tvg-country="IL" group-title="Israel;General",Shelanu TV
 https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8
@@ -676,15 +676,15 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/p
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-name="i24NEWS Français" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/i24-news-il.png" tvg-id="i24french.il" tvg-country="IL" group-title="Israel;News",i24NEWS Français
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 tvg-name="ערוץ ארץ נהדרת (Eretz Nehederet)" tvg-logo="https://images.open-epg.com/x1746.png" tvg-id="greatcountry.il" tvg-country="IL" group-title="Israel;Entertainment",ארץ נהדרת
+#EXTINF:-1 tvg-name="ערוץ ארץ נהדרת (Eretz Nehederet)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/eretz-nehederet.png" tvg-id="greatcountry.il" tvg-country="IL" group-title="Israel;Entertainment",ארץ נהדרת
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/erets/index.m3u8
-#EXTINF:-1 tvg-name="ערוץ סברי מרנן (Sabri Maranan)" tvg-logo="https://images.open-epg.com/x1743.png" tvg-id="sabrimaranan.il" tvg-country="IL" group-title="Israel;Entertainment",סברי מרנן
+#EXTINF:-1 tvg-name="ערוץ סברי מרנן (Sabri Maranan)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/sabri-maranan.png" tvg-id="sabrimaranan.il" tvg-country="IL" group-title="Israel;Entertainment",סברי מרנן
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8
-#EXTINF:-1 tvg-name="FreeTV קומדיה (Comedy)" tvg-logo="https://images.open-epg.com/x1747.png" tvg-id="freetvcomedyseries.il" tvg-country="IL" group-title="Israel;Entertainment",FreeTV קומדיה
+#EXTINF:-1 tvg-name="FreeTV קומדיה (Comedy)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/free-comedy.png" tvg-id="freetvcomedyseries.il" tvg-country="IL" group-title="Israel;Entertainment",FreeTV קומדיה
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_comedy/index.m3u8
-#EXTINF:-1 tvg-name="FreeTV דרמה (Drama)" tvg-logo="https://images.open-epg.com/x1749.png" tvg-id="freetvdramaseries.il" tvg-country="IL" group-title="Israel;Movies",FreeTV דרמה
+#EXTINF:-1 tvg-name="FreeTV דרמה (Drama)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/free-drama.png" tvg-id="freetvdramaseries.il" tvg-country="IL" group-title="Israel;Movies",FreeTV דרמה
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_drama/index.m3u8
-#EXTINF:-1 tvg-name="FreeTV מוזיקה (Music)" tvg-logo="" tvg-country="IL" group-title="Israel;Music",FreeTV מוזיקה
+#EXTINF:-1 tvg-name="FreeTV מוזיקה (Music)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/free-music.png" tvg-country="IL" group-title="Israel;Music",FreeTV מוזיקה
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_music/index.m3u8
-#EXTINF:-1 tvg-name="FreeTV אוכל (Food)" tvg-logo="https://images.open-epg.com/x1750.png" tvg-id="freetvfood.il" tvg-country="IL" group-title="Israel;Lifestyle",FreeTV אוכל
+#EXTINF:-1 tvg-name="FreeTV אוכל (Food)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/free-food.png" tvg-id="freetvfood.il" tvg-country="IL" group-title="Israel;Lifestyle",FreeTV אוכל
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_food/index.m3u8
