@@ -674,3 +674,15 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/p
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-name="i24NEWS Français" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/i24-news-il.png" tvg-id="i24french.il" tvg-country="IL" group-title="Israel;News",i24NEWS Français
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-name="ערוץ ארץ נהדרת (Eretz Nehederet)" tvg-logo="https://images.open-epg.com/x1746.png" tvg-id="greatcountry.il" tvg-country="IL" group-title="Israel;Entertainment",ארץ נהדרת
+https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/erets/index.m3u8
+#EXTINF:-1 tvg-name="ערוץ סברי מרנן (Sabri Maranan)" tvg-logo="https://images.open-epg.com/x1743.png" tvg-id="sabrimaranan.il" tvg-country="IL" group-title="Israel;Entertainment",סברי מרנן
+https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8
+#EXTINF:-1 tvg-name="FreeTV קומדיה (Comedy)" tvg-logo="https://images.open-epg.com/x1747.png" tvg-id="freetvcomedyseries.il" tvg-country="IL" group-title="Israel;Entertainment",FreeTV קומדיה
+https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_comedy/index.m3u8
+#EXTINF:-1 tvg-name="FreeTV דרמה (Drama)" tvg-logo="https://images.open-epg.com/x1749.png" tvg-id="freetvdramaseries.il" tvg-country="IL" group-title="Israel;Movies",FreeTV דרמה
+https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_drama/index.m3u8
+#EXTINF:-1 tvg-name="FreeTV מוזיקה (Music)" tvg-logo="" tvg-country="IL" group-title="Israel;Music",FreeTV מוזיקה
+https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_music/index.m3u8
+#EXTINF:-1 tvg-name="FreeTV אוכל (Food)" tvg-logo="https://images.open-epg.com/x1750.png" tvg-id="freetvfood.il" tvg-country="IL" group-title="Israel;Lifestyle",FreeTV אוכל
+https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_food/index.m3u8
