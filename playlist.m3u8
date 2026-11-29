@@ -94,6 +94,8 @@ https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-name="Motorvision TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/motorvision-tv-de.png" tvg-id="Motorvision.de" tvg-country="DE" group-title="Germany;Lifestyle",Motorvision TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
+#EXTINF:-1 tvg-name="Just Cooking" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/just-cooking-de.png" tvg-id="JUSTCOOKING.de" tvg-country="DE" group-title="Germany;Lifestyle",Just Cooking
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a11d53-de43-7bbd-9725-48edd5f98ded/master.m3u8?country=de
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nickelodeon-de.png" tvg-id="Nickelodeon.de" tvg-country="DE" group-title="Germany;Kids",Nickelodeon
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 #EXTINF:-1 tvg-name="Niederbayern TV" tvg-logo="https://i.imgur.com/9uaMgTk.png" tvg-id="NiederbayernTV.de@SD" tvg-country="DE" group-title="Germany;Regional",Niederbayern TV
