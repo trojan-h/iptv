@@ -657,11 +657,11 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/p
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/erets/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ סברי מרנן (Sabri Maranan)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-sabri-maranan.png" tvg-id="sabrimaranan.il" tvg-country="IL" group-title="Israel;Entertainment",סברי מרנן
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/savri/index.m3u8
-#EXTINF:-1 tvg-name="FreeTV קומדיה (Comedy)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-comedy-v2.png" tvg-id="freetvcomedyseries.il" tvg-country="IL" group-title="Israel;Entertainment",FreeTV קומדיה
+#EXTINF:-1 tvg-name="FreeTV קומדיה (Comedy)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-comedy-v3.png" tvg-id="freetvcomedyseries.il" tvg-country="IL" group-title="Israel;Entertainment",FreeTV קומדיה
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_comedy/index.m3u8
-#EXTINF:-1 tvg-name="FreeTV דרמה (Drama)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-drama-v2.png" tvg-id="freetvdramaseries.il" tvg-country="IL" group-title="Israel;Movies",FreeTV דרמה
+#EXTINF:-1 tvg-name="FreeTV דרמה (Drama)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-drama-v3.png" tvg-id="freetvdramaseries.il" tvg-country="IL" group-title="Israel;Movies",FreeTV דרמה
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_drama/index.m3u8
-#EXTINF:-1 tvg-name="FreeTV מוזיקה (Music)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-music-v2.png" tvg-country="IL" group-title="Israel;Music",FreeTV מוזיקה
+#EXTINF:-1 tvg-name="FreeTV מוזיקה (Music)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-music-v3.png" tvg-country="IL" group-title="Israel;Music",FreeTV מוזיקה
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_music/index.m3u8
-#EXTINF:-1 tvg-name="FreeTV אוכל (Food)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-food-v2.png" tvg-id="freetvfood.il" tvg-country="IL" group-title="Israel;Lifestyle",FreeTV אוכל
+#EXTINF:-1 tvg-name="FreeTV אוכל (Food)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-food-v3.png" tvg-id="freetvfood.il" tvg-country="IL" group-title="Israel;Lifestyle",FreeTV אוכל
 https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/free_food/index.m3u8
